@@ -20,9 +20,9 @@
 | preferredContactMethod 	|   String  	| The best way to contact(Text, Phone, etc) 	|
 |        inventoryItem        	|   Array  	| Shows the related customer's information. 	|
 |          bike          	|   Array   	|          Shows the related bike.          	|
-|        createdAt              |   Date        |  Shows when the customer was created          |
+|        scheduledDate              |   Date        |  Shows when the customer was created          |
 
-## Invetory
+## Inventory
 
 |   Column Name   	| Data Type 	|                    Details                   	|
 |:---------------:	|:---------:	|:--------------------------------------------:	|
