@@ -20,7 +20,7 @@
 | preferredContactMethod 	|   String  	| The best way to contact(Text, Phone, etc) 	|
 |        inventoryItem        	|   Array  	| Shows the related customer's information. 	|
 |          bike          	|   Array   	|          Shows the related bike.          	|
-|        scheduledDate              |   Date        |  Shows when the customer was created          |
+|        scheduledDate              |   Date        |  Shows the repair date         |
 
 ## Inventory
 
