@@ -15,7 +15,7 @@
 |        completed       	|  Boolean  	|      Has the reapair been completed?      	|
 |   repairInstructions   	|   String  	|  A description of what needs to be done.  	|
 | preferredContactMethod 	|   String  	| The best way to contact(Text, Phone, etc) 	|
-|        customer        	|   Array  	| Shows the related customer's information. 	|
+|        inventoryItem        	|   Array  	| Shows the related customer's information. 	|
 |          bike          	|   Array   	|          Shows the related bike.          	|
 |        createdAt              |   Date        |  Shows when the customer was created          |
 
