@@ -6,6 +6,8 @@
 |      name     	|   String  	|                  Customer's name                 	|
 |     email     	|   String  	|             Customer's email address             	|
 |  phoneNumber  	|   String  	|              Customer's phone number             	|
+| repairHistory         | Array         |             Customers repairs |
+| bikes                 | Array         |            Customers bikes  |
 ## Repair
 
 |       Column Name      	| Data Type 	|                  Details                  	|
