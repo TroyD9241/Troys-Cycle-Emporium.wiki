@@ -6,6 +6,7 @@
 |      name     	|   String  	|                  Customer's name                 	|
 |     email     	|   String  	|             Customer's email address             	|
 |  phoneNumber  	|   String  	|              Customer's phone number             	|
+|    createdAt          | Date          |             When the customer was created             |
 | repairHistory         | Array         |             Customers repairs |
 | bikes                 | Array         |            Customers bikes  |
 ## Repair
