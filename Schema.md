@@ -6,8 +6,6 @@
 |      name     	|   String  	|                  Customer's name                 	|
 |     email     	|   String  	|             Customer's email address             	|
 |  phoneNumber  	|   String  	|              Customer's phone number             	|
-| repairHistory 	|   Array   	| Collection of the customer's repair appointments 	|
-
 ## Repair
 
 |       Column Name      	| Data Type 	|                  Details                  	|
@@ -18,7 +16,8 @@
 |   repairInstructions   	|   String  	|  A description of what needs to be done.  	|
 | preferredContactMethod 	|   String  	| The best way to contact(Text, Phone, etc) 	|
 |        customer        	|   Array  	| Shows the related customer's information. 	|
-|          bike          	|  Array   	|          Shows the related bike.          	|
+|          bike          	|   Array   	|          Shows the related bike.          	|
+|        createdAt              |   Date        |  Shows when the customer was created          |
 
 ## Invetory
 
